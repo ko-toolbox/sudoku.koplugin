@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.10.3] - 2026-12-16
+
+### Added
+- Opens from SimpleUI's custom Quick Actions: a `launch()` method, as in
+  game-common 1.27.0.
+
 ## [2.10.2] - 2026-12-09
 
 ### Changed
